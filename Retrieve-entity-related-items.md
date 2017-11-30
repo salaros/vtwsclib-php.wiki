@@ -20,6 +20,7 @@ $entities=$client->invokeOperation('query_related', [
         'relatedLabel'  => 'HelpDesk'
 ], 'GET');
 
+// The output
 array(1) {
   [0]=>
   array(23) {
